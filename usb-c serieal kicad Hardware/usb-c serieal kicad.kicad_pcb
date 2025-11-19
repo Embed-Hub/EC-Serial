@@ -10358,9 +10358,9 @@
 		(descr "20-Lead Plastic Quad Flat, No Lead Package - 3x3 mm Body [QFN] with corner pads; see figure 8.2 of https://www.silabs.com/documents/public/data-sheets/efm8bb1-datasheet.pdf")
 		(tags "QFN 0.5")
 		(property "Reference" "U5"
-			(at -0.65 -3.25 180)
+			(at -0.65 -3.25 0)
 			(layer "F.SilkS")
-			(uuid "21ca2d3a-0b76-49bb-bf85-4af0376747ff")
+			(uuid "e5622439-718e-480f-9712-2b3d270c8a05")
 			(effects
 				(font
 					(size 1 1)
@@ -10372,7 +10372,7 @@
 			(at 0 3 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a336a5b5-4600-4111-a5af-15ed758a6726")
+			(uuid "08cac627-e852-455e-90e9-57facbb78f4a")
 			(effects
 				(font
 					(size 1 1)
@@ -10385,7 +10385,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "66801431-80e6-43c4-864e-6b7c655e4ac9")
+			(uuid "51d7c76c-d79f-4f8f-b0f6-f4461e76aacb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10398,7 +10398,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f3429a6f-ad74-40c1-b268-506385013cb1")
+			(uuid "ff2cfeac-f5ae-4572-b0f4-af5f42ed4a1e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10819,7 +10819,7 @@
 			(uuid "5c0f7114-d447-4e00-a0f1-894e12fdbeef")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Devang Parekh/Downloads/169462170-659-cp2102n-a02-gqfn20/cp2102n-a02-gqfn20.stp"
+		(model "${KIPRJMOD}/cp2102n-a02-gqfn20.stp"
 			(offset
 				(xyz 0 1.5 0)
 			)
